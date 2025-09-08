@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Map with Arrows</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f2f5;
+        }
+
+        .mermaid {
+            width: 90%;
+            max-width: 900px;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="mermaid">
+        graph TD
+            A["My Mind Map"]
+
+            %% Main Branches %%
+            A --> B(Features)
+            A --> C(Technologies)
+            A --> D(Benefits)
+
+            %% Sub-points for Features %%
+            B --> B1("Easy to Create")
+            B --> B2("Customizable")
+            B --> B3("Supports Various Shapes")
+
+            %% Sub-points for Technologies %%
+            C --> C1(HTML)
+            C --> C2(CSS)
+            C --> C3(Mermaid.js)
+
+            %% Sub-points for Benefits %%
+            D --> D1("Great for Brainstorming")
+            D --> D2("Visualizes Complex Ideas")
+            D --> D3("Easy to Share")
+
+            %% Styling Nodes %%
+            style A fill:#1a73e8,stroke:#000,stroke-width:2px,color:#fff
+            style B fill:#34a853,stroke:#000,stroke-width:1px,color:#fff
+            style C fill:#fbbc05,stroke:#000,stroke-width:1px,color:#000
+            style D fill:#ea4335,stroke:#000,stroke-width:1px,color:#fff
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <script>
+        mermaid.initialize({ startOnLoad: true });
+    </script>
+
+</body>
+</html>
